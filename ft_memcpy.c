@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 16:13:56 by csimoes           #+#    #+#             */
-/*   Updated: 2026/10/28 16:22:45 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/10/29 18:37:33 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,4 +28,5 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 		d[i] = s[i];
 		i++;
 	}
+	return (dest);
 }

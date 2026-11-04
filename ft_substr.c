@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 11:41:52 by csimoes           #+#    #+#             */
-/*   Updated: 2026/11/04 16:45:58 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/04 21:13:07 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,6 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	char	*sub;
 	size_t	s_len;
-	size_t	i;
 
 	if (!s)
 		return (NULL);
@@ -28,13 +27,8 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	sub = malloc(sizeof(char) * (len + 1));
 	if (!sub)
 		return (NULL);
-	i = 0;
-	while (i < len)
-	{
-		sub[i] = s[start + i];
-		i++;
-	}
-	sub[i] = '\0';
+	ft_memcpy(sub, &s[start], len);
+	sub[len] = '\0';
 	return (sub);
 }
 

@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/03 11:38:37 by csimoes           #+#    #+#             */
-/*   Updated: 2026/11/04 17:04:45 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/04 21:09:34 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,6 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	char	*joined;
 	size_t	len1;
 	size_t	len2;
-	size_t	i;
 
 	if (!s1 || !s2)
 		return (NULL);
@@ -26,18 +25,9 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	joined = (char *)malloc(sizeof(char) * (len1 + len2 + 1));
 	if (!joined)
 		return (NULL);
-	i = 0;
-	while (i < len1)
-	{
-		joined[i] = s1[i];
-		i++;
-	}
-	while (i < (len2 + len1))
-	{
-		joined[i] = s2[i - len1];
-		i++;
-	}
-	joined[i] = '\0';
+	ft_memcpy(joined, s1, len1);
+	ft_memcpy(&joined[len1], s2, len2);
+	joined[len1 + len2] = '\0';
 	return (joined);
 }
 

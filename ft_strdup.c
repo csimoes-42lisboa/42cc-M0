@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 11:39:56 by csimoes           #+#    #+#             */
-/*   Updated: 2026/11/02 11:40:01 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/06 17:11:05 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,9 +18,7 @@ char	*ft_strdup(const char *s)
 	size_t	i;
 	size_t	len;
 
-	len = 0;
-	while (s[len])
-		len++;
+	len = ft_strlen(s);
 	dup = (malloc(sizeof(char) * (len + 1)));
 	if (!dup)
 		return (NULL);

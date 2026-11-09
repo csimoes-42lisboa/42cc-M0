@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 16:17:41 by csimoes           #+#    #+#             */
-/*   Updated: 2026/11/09 00:26:10 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/09 20:04:17 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,11 +24,9 @@ void	ft_lstdelone(t_list *lst, void (*del)(void *))
 // {
 // 	free(content);
 // }
-
 // int	main(void)
 // {
 // 	t_list	*node;
-
 // 	node = ft_lstnew(ft_strdup("a"));
 // 	if (!node)
 // 		return (1);

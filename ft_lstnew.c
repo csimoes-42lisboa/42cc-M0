@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 10:23:05 by csimoes           #+#    #+#             */
-/*   Updated: 2026/11/06 10:55:03 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/09 20:05:21 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,7 +28,6 @@ t_list	*ft_lstnew(void *content)
 // {
 //     t_list  *node;
 //     char    *str;
-
 //     str = "Hello 42!";
 //     node = ft_lstnew(str);
 //     if (!node)

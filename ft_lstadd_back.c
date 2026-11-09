@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 13:32:27 by csimoes           #+#    #+#             */
-/*   Updated: 2026/11/06 15:28:58 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/09 20:02:38 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,12 +31,10 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 // {
 //     t_list  *head;
 //     t_list  *curr;
-
 //     head = NULL;
 //     ft_lstadd_back(&head, ft_lstnew("1"));
 //     ft_lstadd_back(&head, ft_lstnew("2"));
 //     ft_lstadd_back(&head, ft_lstnew("3"));
-
 //     curr = head;
 //     while (curr)
 //     {

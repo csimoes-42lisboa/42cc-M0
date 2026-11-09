@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 13:05:06 by csimoes           #+#    #+#             */
-/*   Updated: 2026/11/09 14:25:10 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/09 20:05:04 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -42,7 +42,6 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 // 	char	*str;
 // 	char	*new_str;
 // 	int		i;
-
 // 	str = (char *)content;
 // 	new_str = ft_strdup(str);
 // 	if (!new_str)

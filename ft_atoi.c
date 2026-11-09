@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 14:53:31 by csimoes           #+#    #+#             */
-/*   Updated: 2026/10/28 14:58:20 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/09 19:50:12 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,3 +39,10 @@ int	ft_atoi(const char *str)
 	total = total * signal;
 	return (total);
 }
+
+// int main (void)
+// {
+// 	int a1 = ft_atoi("12");
+// 	int a2 = ft_atoi("-234");
+// 	printf("%d, %d\n", a1, a2);
+// }

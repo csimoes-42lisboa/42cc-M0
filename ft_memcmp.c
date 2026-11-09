@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 19:33:29 by csimoes           #+#    #+#             */
-/*   Updated: 2026/10/29 19:48:42 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/09 20:38:55 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,3 +29,18 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 	}
 	return (0);
 }
+
+// int main(void)
+// {
+// 	int a[] = {300, 450, 20, 12};
+// 	int b[] = {300, 450, 01, 80};
+// 	char *c = ",\t";
+// 	char *d = ",\n";
+// 	printf("%d\n", ft_memcmp(a, b, 8));
+// 	printf("%d\n", ft_memcmp(a, b, 9));
+// 	printf("%s\n", (char*)a);
+// 	printf("%d\n", ft_memcmp(a, c, 1));
+// 	printf("%d\n", ft_memcmp(a, c, 3));
+// 	printf("%d\n", ft_memcmp(d, c, 1));
+// 	printf("%d\n", ft_memcmp(d, c, 2));
+// }

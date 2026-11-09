@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/27 14:08:38 by csimoes           #+#    #+#             */
-/*   Updated: 2026/11/08 18:24:18 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/09 20:09:02 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,7 @@
 # include <stdlib.h>
 # include <stdio.h>
 # include <limits.h>
+# include <string.h>
 
 typedef struct s_list
 {

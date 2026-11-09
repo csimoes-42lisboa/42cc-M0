@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 14:56:09 by csimoes           #+#    #+#             */
-/*   Updated: 2026/10/28 15:01:19 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/09 19:19:30 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,3 +18,11 @@ int	ft_isdigit(int c)
 		return (1);
 	return (0);
 }
+
+// int main (void)
+// {
+// 	char *a = "4a ";
+// 	printf("%d\n", ft_isdigit((int)a[0]));
+// 	printf("%d\n", ft_isdigit((int)a[1]));
+// 	printf("%d\n", ft_isdigit((int)a[2]));
+// }

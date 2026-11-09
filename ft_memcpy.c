@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 16:13:56 by csimoes           #+#    #+#             */
-/*   Updated: 2026/10/29 18:37:33 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/09 20:56:55 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -30,3 +30,12 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 	}
 	return (dest);
 }
+
+// int main(void)
+// {
+// 	int ds[] = {32, 10, 31};
+// 	char sr[] = "       "; 
+// 	printf("%d\n", ds[0]);
+// 	ft_memcpy(ds, sr, 5);
+// 	printf("%d, %d, %d\n", ds[0], ds[1], ds[2]);
+// }

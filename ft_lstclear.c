@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/09 09:27:22 by csimoes           #+#    #+#             */
-/*   Updated: 2026/11/09 13:01:47 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/09 20:03:44 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,13 +32,11 @@ void	ft_lstclear(t_list **lst, void (*del)(void *))
 // {
 // 	free(content);
 // }
-
 // int	main(void)
 // {
 // 	t_list	*head;
 // 	t_list	*node1;
 // 	t_list	*node2;
-
 // 	node1 = malloc(sizeof(t_list));
 // 	node2 = malloc(sizeof(t_list));
 // 	node1->content = ft_strdup("test1");
@@ -46,9 +44,7 @@ void	ft_lstclear(t_list **lst, void (*del)(void *))
 // 	node2->content = ft_strdup("test2");
 // 	node2->next = NULL;
 // 	head = node1;
-
 // 	ft_lstclear(&head, del_content);
-
 // 	if (head == NULL)
 // 		printf("OK\n");
 // 	else

@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 11:20:51 by csimoes           #+#    #+#             */
-/*   Updated: 2026/11/04 17:06:54 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/09 20:02:11 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -60,26 +60,20 @@ char	*ft_itoa(int n)
 // int	main(void)
 // {
 // 	char	*res;
-
 // 	res = ft_itoa(12345);
 // 	printf("+[%s]\n", res);
 // 	free(res);
-
 // 	res = ft_itoa(-42);
 // 	printf("-[%s]\n", res);
 // 	free(res);
-
 // 	res = ft_itoa(0);
 // 	printf("0[%s]\n", res);
 // 	free(res);
-
 // 	res = ft_itoa(INT_MIN);
 // 	printf("min[%s]\n", res);
 // 	free(res);
-
 // 	res = ft_itoa(INT_MAX);
 // 	printf("max[%s]\n", res);
 // 	free(res);
-
 // 	return (0);
 // }

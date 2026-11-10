@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 15:00:44 by csimoes           #+#    #+#             */
-/*   Updated: 2026/10/28 15:00:49 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/10 11:44:50 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,3 +23,9 @@ size_t	ft_strlen(const char *str)
 	}
 	return (n);
 }
+
+// int main(void)
+// {
+// 	size_t a = ft_strlen("123");
+// 	printf("%zu", a);
+// }

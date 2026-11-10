@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 14:56:58 by csimoes           #+#    #+#             */
-/*   Updated: 2026/10/29 20:04:40 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/10 12:33:57 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,3 +18,9 @@ int	ft_tolower(int c)
 		return (c + 32);
 	return (c);
 }
+
+// int main(void)
+// {
+// 	char a = ft_tolower('C');
+// 	printf("%c", a);
+// }

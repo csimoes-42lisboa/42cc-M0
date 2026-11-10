@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 17:16:16 by csimoes           #+#    #+#             */
-/*   Updated: 2026/10/29 17:53:54 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/10 12:55:00 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,7 +17,7 @@ char	*ft_strchr(const char *s, int c)
 	unsigned char	target;
 
 	target = (unsigned char)c;
-	while (*s != target)
+	while ((unsigned char)*s != target)
 	{
 		if (*s == '\0')
 			return (NULL);
@@ -25,3 +25,10 @@ char	*ft_strchr(const char *s, int c)
 	}
 	return ((char *)s);
 }
+
+// int main(void)
+// {
+// 	char *a = "abcde";
+// 	char *b = ft_strchr(a, 'c');
+// 	printf("%s\n", b);
+// }

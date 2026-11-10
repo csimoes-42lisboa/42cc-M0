@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/02 11:39:56 by csimoes           #+#    #+#             */
-/*   Updated: 2026/11/06 17:11:05 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/10 11:11:04 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,3 +31,10 @@ char	*ft_strdup(const char *s)
 	dup[len] = '\0';
 	return (dup);
 }
+
+// int main(void)
+// {
+// 	char *a = ft_strdup("abc");
+// 	printf("%s", a);
+//	free(a);
+// }

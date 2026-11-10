@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 14:59:26 by csimoes           #+#    #+#             */
-/*   Updated: 2026/10/28 14:59:37 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/10 11:36:30 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,3 +35,11 @@ size_t	ft_strlcat(char *dest, const char *src, size_t size)
 	dest[d_l + i] = '\0';
 	return (d_l + s_l);
 }
+
+// int main(void)
+// {
+// 	char d[] = "aaa";
+// 	char *s = "xxx";
+// 	size_t n = ft_strlcat(d, s, 7);
+// 	printf("%zu|%s", n, d);
+// }

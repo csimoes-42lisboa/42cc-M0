@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 14:59:49 by csimoes           #+#    #+#             */
-/*   Updated: 2026/10/28 14:59:51 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/10 11:37:22 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,11 +17,7 @@ size_t	ft_strlcpy(char *dest, const char *src, size_t size)
 	size_t	i;
 	size_t	n;
 
-	n = 0;
-	while (src[n])
-	{
-		n++;
-	}
+	n = ft_strlen(src);
 	if (size == 0)
 		return (n);
 	i = 0;
@@ -33,3 +29,11 @@ size_t	ft_strlcpy(char *dest, const char *src, size_t size)
 	dest[i] = '\0';
 	return (n);
 }
+
+// int main(void)
+// {
+// 	char d[] = "aaaaaa";
+// 	char s[] = "xxxx";
+// 	size_t nr = ft_strlcpy(d, s, 4);
+// 	printf("%zu, %s", nr, d);
+// }

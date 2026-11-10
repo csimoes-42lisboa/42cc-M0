@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 14:56:37 by csimoes           #+#    #+#             */
-/*   Updated: 2026/10/28 15:41:26 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/10 11:03:19 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,3 +26,10 @@ void	*ft_memset(void *s, int c, size_t n)
 	}
 	return (s);
 }
+
+// int main(void)
+// {
+// 	char a[] = "aaaaaa";
+// 	ft_memset(a, '1', 3);
+// 	printf("%s\n", a);
+// }

@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 14:58:40 by csimoes           #+#    #+#             */
-/*   Updated: 2026/10/29 18:12:15 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/10 12:06:08 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,3 +27,11 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 	}
 	return (0);
 }
+
+// int main(void)
+// {
+// 	char a[] = "aabf";
+// 	char b[] = "aafb";
+
+// 	printf("%d, %d", ft_strncmp(a, b, 3), ft_strncmp(a, b, 2));
+// }

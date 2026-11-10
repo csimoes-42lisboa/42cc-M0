@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 16:26:18 by csimoes           #+#    #+#             */
-/*   Updated: 2026/10/29 17:37:43 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/10 11:00:30 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,3 +38,22 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	}
 	return (dest);
 }
+
+// int main(void)
+// {
+// 	char src[] = "1234567890";
+// 	char dest[20] = "--------------------";
+
+// 	ft_memmove(dest, src, 5);
+// 	printf("normal:%s\n", dest);
+
+// 	char overlap1[] = "abcdefghij";
+// 	ft_memmove(overlap1 + 2, overlap1, 5);
+// 	printf("dst>src:%s\n", overlap1);
+
+// 	char overlap2[] = "abcdefghij";
+// 	ft_memmove(overlap2, overlap2 + 2, 5);
+// 	printf("dst<src:%s\n", overlap2);
+
+// 	return (0);
+// }

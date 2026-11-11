@@ -6,7 +6,7 @@
 /*   By: csimoes <csimoes@student.42lisboa.com>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/28 14:59:26 by csimoes           #+#    #+#             */
-/*   Updated: 2026/11/10 11:36:30 by csimoes          ###   ########.fr       */
+/*   Updated: 2026/11/11 16:40:18 by csimoes          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,7 +20,7 @@ size_t	ft_strlcat(char *dest, const char *src, size_t size)
 
 	s_l = ft_strlen(src);
 	d_l = 0;
-	while (dest[d_l] != '\0')
+	while (dest[d_l] != '\0' && d_l < size)
 	{
 		d_l++;
 	}
